@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Itstep - P51\\C#\\HW_3.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F083305-FD0C-4ACD-9F21-1EA9BB389C1A}|HW_3.2\\HW_3.2.csproj|e:\\itstep - p51\\c#\\hw_3.2\\hw_3.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F083305-FD0C-4ACD-9F21-1EA9BB389C1A}|HW_3.2\\HW_3.2.csproj|solutionrelative:hw_3.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F083305-FD0C-4ACD-9F21-1EA9BB389C1A}|HW_3.2\\HW_3.2.csproj|e:\\itstep - p51\\c#\\hw_3.2\\hw_3.2\\tasks\\task1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F083305-FD0C-4ACD-9F21-1EA9BB389C1A}|HW_3.2\\HW_3.2.csproj|solutionrelative:hw_3.2\\tasks\\task1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D498C98-E449-49DB-8D79-744DC99BF294}|BLL\\BLL.csproj|e:\\itstep - p51\\c#\\hw_3.2\\bll\\modules\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D498C98-E449-49DB-8D79-744DC99BF294}|BLL\\BLL.csproj|solutionrelative:bll\\modules\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D498C98-E449-49DB-8D79-744DC99BF294}|BLL\\BLL.csproj|e:\\itstep - p51\\c#\\hw_3.2\\bll\\modules\\kettle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D498C98-E449-49DB-8D79-744DC99BF294}|BLL\\BLL.csproj|solutionrelative:bll\\modules\\kettle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D498C98-E449-49DB-8D79-744DC99BF294}|BLL\\BLL.csproj|e:\\itstep - p51\\c#\\hw_3.2\\bll\\modules\\microwave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D498C98-E449-49DB-8D79-744DC99BF294}|BLL\\BLL.csproj|solutionrelative:bll\\modules\\microwave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D498C98-E449-49DB-8D79-744DC99BF294}|BLL\\BLL.csproj|e:\\itstep - p51\\c#\\hw_3.2\\bll\\modules\\steamship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D498C98-E449-49DB-8D79-744DC99BF294}|BLL\\BLL.csproj|solutionrelative:bll\\modules\\steamship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D498C98-E449-49DB-8D79-744DC99BF294}|BLL\\BLL.csproj|e:\\itstep - p51\\c#\\hw_3.2\\bll\\logic\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D498C98-E449-49DB-8D79-744DC99BF294}|BLL\\BLL.csproj|solutionrelative:bll\\logic\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 260,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Task1.cs",
+              "DocumentMoniker": "E:\\Itstep - P51\\C#\\HW_3.2\\HW_3.2\\Tasks\\Task1.cs",
+              "RelativeDocumentMoniker": "HW_3.2\\Tasks\\Task1.cs",
+              "ToolTip": "E:\\Itstep - P51\\C#\\HW_3.2\\HW_3.2\\Tasks\\Task1.cs",
+              "RelativeToolTip": "HW_3.2\\Tasks\\Task1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T11:14:38.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SteamShip.cs",
+              "DocumentMoniker": "E:\\Itstep - P51\\C#\\HW_3.2\\BLL\\Modules\\SteamShip.cs",
+              "RelativeDocumentMoniker": "BLL\\Modules\\SteamShip.cs",
+              "ToolTip": "E:\\Itstep - P51\\C#\\HW_3.2\\BLL\\Modules\\SteamShip.cs",
+              "RelativeToolTip": "BLL\\Modules\\SteamShip.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T11:11:57.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Car.cs",
+              "DocumentMoniker": "E:\\Itstep - P51\\C#\\HW_3.2\\BLL\\Modules\\Car.cs",
+              "RelativeDocumentMoniker": "BLL\\Modules\\Car.cs",
+              "ToolTip": "E:\\Itstep - P51\\C#\\HW_3.2\\BLL\\Modules\\Car.cs",
+              "RelativeToolTip": "BLL\\Modules\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T11:10:58.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Microwave.cs",
+              "DocumentMoniker": "E:\\Itstep - P51\\C#\\HW_3.2\\BLL\\Modules\\Microwave.cs",
+              "RelativeDocumentMoniker": "BLL\\Modules\\Microwave.cs",
+              "ToolTip": "E:\\Itstep - P51\\C#\\HW_3.2\\BLL\\Modules\\Microwave.cs",
+              "RelativeToolTip": "BLL\\Modules\\Microwave.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T11:10:40.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Kettle.cs",
+              "DocumentMoniker": "E:\\Itstep - P51\\C#\\HW_3.2\\BLL\\Modules\\Kettle.cs",
+              "RelativeDocumentMoniker": "BLL\\Modules\\Kettle.cs",
+              "ToolTip": "E:\\Itstep - P51\\C#\\HW_3.2\\BLL\\Modules\\Kettle.cs",
+              "RelativeToolTip": "BLL\\Modules\\Kettle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T11:06:32.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Device.cs",
+              "DocumentMoniker": "E:\\Itstep - P51\\C#\\HW_3.2\\BLL\\Logic\\Device.cs",
+              "RelativeDocumentMoniker": "BLL\\Logic\\Device.cs",
+              "ToolTip": "E:\\Itstep - P51\\C#\\HW_3.2\\BLL\\Logic\\Device.cs",
+              "RelativeToolTip": "BLL\\Logic\\Device.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA9wB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T11:00:35.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Itstep - P51\\C#\\HW_3.2\\HW_3.2\\Program.cs",
+              "RelativeDocumentMoniker": "HW_3.2\\Program.cs",
+              "ToolTip": "E:\\Itstep - P51\\C#\\HW_3.2\\HW_3.2\\Program.cs",
+              "RelativeToolTip": "HW_3.2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T10:58:42.314Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+E:\Itstep - P51\C#\Lesson_10\Lesson_10\bin\Debug\Lesson_10.exe.config
+E:\Itstep - P51\C#\Lesson_10\Lesson_10\bin\Debug\Lesson_10.exe
+E:\Itstep - P51\C#\Lesson_10\Lesson_10\bin\Debug\Lesson_10.pdb
+E:\Itstep - P51\C#\Lesson_10\Lesson_10\obj\Debug\Lesson_10.csproj.AssemblyReference.cache
+E:\Itstep - P51\C#\Lesson_10\Lesson_10\obj\Debug\Lesson_10.csproj.CoreCompileInputs.cache
+E:\Itstep - P51\C#\Lesson_10\Lesson_10\obj\Debug\Lesson_10.exe
+E:\Itstep - P51\C#\Lesson_10\Lesson_10\obj\Debug\Lesson_10.pdb

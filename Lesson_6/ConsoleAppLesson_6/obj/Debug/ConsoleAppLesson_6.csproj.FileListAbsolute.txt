@@ -1,0 +1,7 @@
+C:\Users\akubisin_s\source\repos\ConsoleAppLesson_6\ConsoleAppLesson_6\bin\Debug\ConsoleAppLesson_6.exe.config
+C:\Users\akubisin_s\source\repos\ConsoleAppLesson_6\ConsoleAppLesson_6\bin\Debug\ConsoleAppLesson_6.exe
+C:\Users\akubisin_s\source\repos\ConsoleAppLesson_6\ConsoleAppLesson_6\bin\Debug\ConsoleAppLesson_6.pdb
+C:\Users\akubisin_s\source\repos\ConsoleAppLesson_6\ConsoleAppLesson_6\obj\Debug\ConsoleAppLesson_6.csproj.AssemblyReference.cache
+C:\Users\akubisin_s\source\repos\ConsoleAppLesson_6\ConsoleAppLesson_6\obj\Debug\ConsoleAppLesson_6.csproj.CoreCompileInputs.cache
+C:\Users\akubisin_s\source\repos\ConsoleAppLesson_6\ConsoleAppLesson_6\obj\Debug\ConsoleAppLesson_6.exe
+C:\Users\akubisin_s\source\repos\ConsoleAppLesson_6\ConsoleAppLesson_6\obj\Debug\ConsoleAppLesson_6.pdb

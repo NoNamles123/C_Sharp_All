@@ -1,0 +1,15 @@
+E:\Itstep - P51\C#\Lesson3\Lesson3\bin\Debug\net8.0\Lesson3.exe
+E:\Itstep - P51\C#\Lesson3\Lesson3\bin\Debug\net8.0\Lesson3.deps.json
+E:\Itstep - P51\C#\Lesson3\Lesson3\bin\Debug\net8.0\Lesson3.runtimeconfig.json
+E:\Itstep - P51\C#\Lesson3\Lesson3\bin\Debug\net8.0\Lesson3.dll
+E:\Itstep - P51\C#\Lesson3\Lesson3\bin\Debug\net8.0\Lesson3.pdb
+E:\Itstep - P51\C#\Lesson3\Lesson3\obj\Debug\net8.0\Lesson3.GeneratedMSBuildEditorConfig.editorconfig
+E:\Itstep - P51\C#\Lesson3\Lesson3\obj\Debug\net8.0\Lesson3.AssemblyInfoInputs.cache
+E:\Itstep - P51\C#\Lesson3\Lesson3\obj\Debug\net8.0\Lesson3.AssemblyInfo.cs
+E:\Itstep - P51\C#\Lesson3\Lesson3\obj\Debug\net8.0\Lesson3.csproj.CoreCompileInputs.cache
+E:\Itstep - P51\C#\Lesson3\Lesson3\obj\Debug\net8.0\Lesson3.dll
+E:\Itstep - P51\C#\Lesson3\Lesson3\obj\Debug\net8.0\refint\Lesson3.dll
+E:\Itstep - P51\C#\Lesson3\Lesson3\obj\Debug\net8.0\Lesson3.pdb
+E:\Itstep - P51\C#\Lesson3\Lesson3\obj\Debug\net8.0\Lesson3.genruntimeconfig.cache
+E:\Itstep - P51\C#\Lesson3\Lesson3\obj\Debug\net8.0\ref\Lesson3.dll
+E:\Itstep - P51\C#\Lesson3\Lesson3\obj\Debug\net8.0\Lesson3.csproj.Up2Date

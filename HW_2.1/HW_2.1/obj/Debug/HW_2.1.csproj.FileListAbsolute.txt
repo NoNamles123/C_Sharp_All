@@ -1,0 +1,7 @@
+E:\Itstep - P51\C#\HW_2.1\HW_2.1\bin\Debug\HW_2.1.exe.config
+E:\Itstep - P51\C#\HW_2.1\HW_2.1\bin\Debug\HW_2.1.exe
+E:\Itstep - P51\C#\HW_2.1\HW_2.1\bin\Debug\HW_2.1.pdb
+E:\Itstep - P51\C#\HW_2.1\HW_2.1\obj\Debug\HW_2.1.csproj.AssemblyReference.cache
+E:\Itstep - P51\C#\HW_2.1\HW_2.1\obj\Debug\HW_2.1.csproj.CoreCompileInputs.cache
+E:\Itstep - P51\C#\HW_2.1\HW_2.1\obj\Debug\HW_2.1.exe
+E:\Itstep - P51\C#\HW_2.1\HW_2.1\obj\Debug\HW_2.1.pdb

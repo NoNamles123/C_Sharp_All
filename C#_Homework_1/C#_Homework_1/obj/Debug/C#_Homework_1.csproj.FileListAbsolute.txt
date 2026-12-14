@@ -1,0 +1,7 @@
+E:\Itstep - P51\C#\C#_Homework_1\C#_Homework_1\bin\Debug\C#_Homework_1.exe.config
+E:\Itstep - P51\C#\C#_Homework_1\C#_Homework_1\bin\Debug\C#_Homework_1.exe
+E:\Itstep - P51\C#\C#_Homework_1\C#_Homework_1\bin\Debug\C#_Homework_1.pdb
+E:\Itstep - P51\C#\C#_Homework_1\C#_Homework_1\obj\Debug\C#_Homework_1.csproj.AssemblyReference.cache
+E:\Itstep - P51\C#\C#_Homework_1\C#_Homework_1\obj\Debug\C#_Homework_1.csproj.CoreCompileInputs.cache
+E:\Itstep - P51\C#\C#_Homework_1\C#_Homework_1\obj\Debug\C#_Homework_1.exe
+E:\Itstep - P51\C#\C#_Homework_1\C#_Homework_1\obj\Debug\C#_Homework_1.pdb

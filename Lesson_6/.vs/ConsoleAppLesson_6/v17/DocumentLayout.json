@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|c:\\users\\akubisin_s\\source\\repos\\consoleapplesson_6\\consoleapplesson_6\\services\\carservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|solutionrelative:consoleapplesson_6\\services\\carservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\consoleapplesson_6\\services\\animalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|solutionrelative:consoleapplesson_6\\services\\animalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\consoleapplesson_6\\interfaces\\iservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|solutionrelative:consoleapplesson_6\\interfaces\\iservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\consoleapplesson_6\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|solutionrelative:consoleapplesson_6\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\consoleapplesson_6\\interfaces\\iautentefication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|solutionrelative:consoleapplesson_6\\interfaces\\iautentefication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\consoleapplesson_6\\abstractmodels\\human.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|solutionrelative:consoleapplesson_6\\abstractmodels\\human.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\consoleapplesson_6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|solutionrelative:consoleapplesson_6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\consoleapplesson_6\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|solutionrelative:consoleapplesson_6\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\consoleapplesson_6\\models\\people.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|solutionrelative:consoleapplesson_6\\models\\people.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\consoleapplesson_6\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|solutionrelative:consoleapplesson_6\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\consoleapplesson_6\\models\\stackenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E041688-1719-4717-B59A-265CBE1D2E20}|ConsoleAppLesson_6\\ConsoleAppLesson_6.csproj|solutionrelative:consoleapplesson_6\\models\\stackenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 260,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CarService.cs",
+              "DocumentMoniker": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Services\\CarService.cs",
+              "RelativeDocumentMoniker": "ConsoleAppLesson_6\\Services\\CarService.cs",
+              "ToolTip": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Services\\CarService.cs",
+              "RelativeToolTip": "ConsoleAppLesson_6\\Services\\CarService.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAxwBkAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T18:13:29.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "ConsoleAppLesson_6\\Models\\Car.cs",
+              "ToolTip": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Models\\Car.cs",
+              "RelativeToolTip": "ConsoleAppLesson_6\\Models\\Car.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T18:08:36.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AnimalService.cs",
+              "DocumentMoniker": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Services\\AnimalService.cs",
+              "RelativeDocumentMoniker": "ConsoleAppLesson_6\\Services\\AnimalService.cs",
+              "ToolTip": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Services\\AnimalService.cs",
+              "RelativeToolTip": "ConsoleAppLesson_6\\Services\\AnimalService.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAsAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T18:17:07.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Models\\Teacher.cs",
+              "RelativeDocumentMoniker": "ConsoleAppLesson_6\\Models\\Teacher.cs",
+              "ToolTip": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Models\\Teacher.cs",
+              "RelativeToolTip": "ConsoleAppLesson_6\\Models\\Teacher.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T18:00:35.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IAutentefication.cs",
+              "DocumentMoniker": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Interfaces\\IAutentefication.cs",
+              "RelativeDocumentMoniker": "ConsoleAppLesson_6\\Interfaces\\IAutentefication.cs",
+              "ToolTip": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Interfaces\\IAutentefication.cs",
+              "RelativeToolTip": "ConsoleAppLesson_6\\Interfaces\\IAutentefication.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T17:57:23.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IService.cs",
+              "DocumentMoniker": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Interfaces\\IService.cs",
+              "RelativeDocumentMoniker": "ConsoleAppLesson_6\\Interfaces\\IService.cs",
+              "ToolTip": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Interfaces\\IService.cs",
+              "RelativeToolTip": "ConsoleAppLesson_6\\Interfaces\\IService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T17:56:23.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Human.cs",
+              "DocumentMoniker": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\AbstractModels\\Human.cs",
+              "RelativeDocumentMoniker": "ConsoleAppLesson_6\\AbstractModels\\Human.cs",
+              "ToolTip": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\AbstractModels\\Human.cs",
+              "RelativeToolTip": "ConsoleAppLesson_6\\AbstractModels\\Human.cs",
+              "ViewState": "AQIAACMAAAAAAAAAAAAuwC8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T17:12:32.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "ConsoleAppLesson_6\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Models\\Employee.cs",
+              "RelativeToolTip": "ConsoleAppLesson_6\\Models\\Employee.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAwwCkAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T16:18:24.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "People.cs",
+              "DocumentMoniker": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Models\\People.cs",
+              "RelativeDocumentMoniker": "ConsoleAppLesson_6\\Models\\People.cs",
+              "ToolTip": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Models\\People.cs",
+              "RelativeToolTip": "ConsoleAppLesson_6\\Models\\People.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T16:18:01.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleAppLesson_6\\Program.cs",
+              "ToolTip": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Program.cs",
+              "RelativeToolTip": "ConsoleAppLesson_6\\Program.cs",
+              "ViewState": "AQIAAFkAAAAAAAAAAAAswIkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T15:53:37.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StackEnum.cs",
+              "DocumentMoniker": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Models\\StackEnum.cs",
+              "RelativeDocumentMoniker": "ConsoleAppLesson_6\\Models\\StackEnum.cs",
+              "ToolTip": "C:\\Users\\akubisin_s\\source\\repos\\ConsoleAppLesson_6\\ConsoleAppLesson_6\\Models\\StackEnum.cs",
+              "RelativeToolTip": "ConsoleAppLesson_6\\Models\\StackEnum.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T16:28:57.613Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

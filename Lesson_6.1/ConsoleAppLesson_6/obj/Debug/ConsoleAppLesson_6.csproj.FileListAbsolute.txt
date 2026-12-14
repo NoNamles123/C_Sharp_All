@@ -1,0 +1,14 @@
+C:\Users\akubisin_s\source\repos\ConsoleAppLesson_6\ConsoleAppLesson_6\bin\Debug\ConsoleAppLesson_6.exe.config
+C:\Users\akubisin_s\source\repos\ConsoleAppLesson_6\ConsoleAppLesson_6\bin\Debug\ConsoleAppLesson_6.exe
+C:\Users\akubisin_s\source\repos\ConsoleAppLesson_6\ConsoleAppLesson_6\bin\Debug\ConsoleAppLesson_6.pdb
+C:\Users\akubisin_s\source\repos\ConsoleAppLesson_6\ConsoleAppLesson_6\obj\Debug\ConsoleAppLesson_6.csproj.AssemblyReference.cache
+C:\Users\akubisin_s\source\repos\ConsoleAppLesson_6\ConsoleAppLesson_6\obj\Debug\ConsoleAppLesson_6.csproj.CoreCompileInputs.cache
+C:\Users\akubisin_s\source\repos\ConsoleAppLesson_6\ConsoleAppLesson_6\obj\Debug\ConsoleAppLesson_6.exe
+C:\Users\akubisin_s\source\repos\ConsoleAppLesson_6\ConsoleAppLesson_6\obj\Debug\ConsoleAppLesson_6.pdb
+E:\Itstep - P51\C#\Lesson_6.1\ConsoleAppLesson_6\bin\Debug\ConsoleAppLesson_6.exe.config
+E:\Itstep - P51\C#\Lesson_6.1\ConsoleAppLesson_6\bin\Debug\ConsoleAppLesson_6.exe
+E:\Itstep - P51\C#\Lesson_6.1\ConsoleAppLesson_6\bin\Debug\ConsoleAppLesson_6.pdb
+E:\Itstep - P51\C#\Lesson_6.1\ConsoleAppLesson_6\obj\Debug\ConsoleAppLesson_6.csproj.AssemblyReference.cache
+E:\Itstep - P51\C#\Lesson_6.1\ConsoleAppLesson_6\obj\Debug\ConsoleAppLesson_6.csproj.CoreCompileInputs.cache
+E:\Itstep - P51\C#\Lesson_6.1\ConsoleAppLesson_6\obj\Debug\ConsoleAppLesson_6.exe
+E:\Itstep - P51\C#\Lesson_6.1\ConsoleAppLesson_6\obj\Debug\ConsoleAppLesson_6.pdb

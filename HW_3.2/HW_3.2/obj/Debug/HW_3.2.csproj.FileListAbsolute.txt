@@ -1,0 +1,10 @@
+E:\Itstep - P51\C#\HW_3.2\HW_3.2\bin\Debug\HW_3.2.exe.config
+E:\Itstep - P51\C#\HW_3.2\HW_3.2\bin\Debug\HW_3.2.exe
+E:\Itstep - P51\C#\HW_3.2\HW_3.2\bin\Debug\HW_3.2.pdb
+E:\Itstep - P51\C#\HW_3.2\HW_3.2\bin\Debug\BLL.dll
+E:\Itstep - P51\C#\HW_3.2\HW_3.2\bin\Debug\BLL.pdb
+E:\Itstep - P51\C#\HW_3.2\HW_3.2\obj\Debug\HW_3.2.csproj.AssemblyReference.cache
+E:\Itstep - P51\C#\HW_3.2\HW_3.2\obj\Debug\HW_3.2.csproj.CoreCompileInputs.cache
+E:\Itstep - P51\C#\HW_3.2\HW_3.2\obj\Debug\HW_3.2.csproj.Up2Date
+E:\Itstep - P51\C#\HW_3.2\HW_3.2\obj\Debug\HW_3.2.exe
+E:\Itstep - P51\C#\HW_3.2\HW_3.2\obj\Debug\HW_3.2.pdb

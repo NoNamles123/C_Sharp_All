@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Itstep - P51\\C#\\HW_5.1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2309DBC2-2355-4318-8028-5F6E50D6DA5D}|HW_5.1\\HW_5.1.csproj|e:\\itstep - p51\\c#\\hw_5.1\\hw_5.1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2309DBC2-2355-4318-8028-5F6E50D6DA5D}|HW_5.1\\HW_5.1.csproj|solutionrelative:hw_5.1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E07B4C7-1204-4CEC-BD51-6F761736A74D}|BLL\\BLL.csproj|e:\\itstep - p51\\c#\\hw_5.1\\bll\\modules\\array.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E07B4C7-1204-4CEC-BD51-6F761736A74D}|BLL\\BLL.csproj|solutionrelative:bll\\modules\\array.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E07B4C7-1204-4CEC-BD51-6F761736A74D}|BLL\\BLL.csproj|e:\\itstep - p51\\c#\\hw_5.1\\bll\\interfaces\\imath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E07B4C7-1204-4CEC-BD51-6F761736A74D}|BLL\\BLL.csproj|solutionrelative:bll\\interfaces\\imath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E07B4C7-1204-4CEC-BD51-6F761736A74D}|BLL\\BLL.csproj|e:\\itstep - p51\\c#\\hw_5.1\\bll\\interfaces\\isort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E07B4C7-1204-4CEC-BD51-6F761736A74D}|BLL\\BLL.csproj|solutionrelative:bll\\interfaces\\isort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2309DBC2-2355-4318-8028-5F6E50D6DA5D}|HW_5.1\\HW_5.1.csproj|e:\\itstep - p51\\c#\\hw_5.1\\hw_5.1\\tasks\\task3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2309DBC2-2355-4318-8028-5F6E50D6DA5D}|HW_5.1\\HW_5.1.csproj|solutionrelative:hw_5.1\\tasks\\task3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2309DBC2-2355-4318-8028-5F6E50D6DA5D}|HW_5.1\\HW_5.1.csproj|e:\\itstep - p51\\c#\\hw_5.1\\hw_5.1\\tasks\\task2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2309DBC2-2355-4318-8028-5F6E50D6DA5D}|HW_5.1\\HW_5.1.csproj|solutionrelative:hw_5.1\\tasks\\task2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2309DBC2-2355-4318-8028-5F6E50D6DA5D}|HW_5.1\\HW_5.1.csproj|e:\\itstep - p51\\c#\\hw_5.1\\hw_5.1\\tasks\\task1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2309DBC2-2355-4318-8028-5F6E50D6DA5D}|HW_5.1\\HW_5.1.csproj|solutionrelative:hw_5.1\\tasks\\task1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E07B4C7-1204-4CEC-BD51-6F761736A74D}|BLL\\BLL.csproj|e:\\itstep - p51\\c#\\hw_5.1\\bll\\interfaces\\ioutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E07B4C7-1204-4CEC-BD51-6F761736A74D}|BLL\\BLL.csproj|solutionrelative:bll\\interfaces\\ioutput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 260,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Task3.cs",
+              "DocumentMoniker": "E:\\Itstep - P51\\C#\\HW_5.1\\HW_5.1\\Tasks\\Task3.cs",
+              "RelativeDocumentMoniker": "HW_5.1\\Tasks\\Task3.cs",
+              "ToolTip": "E:\\Itstep - P51\\C#\\HW_5.1\\HW_5.1\\Tasks\\Task3.cs",
+              "RelativeToolTip": "HW_5.1\\Tasks\\Task3.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwBEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T13:27:01.479Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Task2.cs",
+              "DocumentMoniker": "E:\\Itstep - P51\\C#\\HW_5.1\\HW_5.1\\Tasks\\Task2.cs",
+              "RelativeDocumentMoniker": "HW_5.1\\Tasks\\Task2.cs",
+              "ToolTip": "E:\\Itstep - P51\\C#\\HW_5.1\\HW_5.1\\Tasks\\Task2.cs",
+              "RelativeToolTip": "HW_5.1\\Tasks\\Task2.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T13:26:13.37Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Task1.cs",
+              "DocumentMoniker": "E:\\Itstep - P51\\C#\\HW_5.1\\HW_5.1\\Tasks\\Task1.cs",
+              "RelativeDocumentMoniker": "HW_5.1\\Tasks\\Task1.cs",
+              "ToolTip": "E:\\Itstep - P51\\C#\\HW_5.1\\HW_5.1\\Tasks\\Task1.cs",
+              "RelativeToolTip": "HW_5.1\\Tasks\\Task1.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T13:20:51.064Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Array.cs",
+              "DocumentMoniker": "E:\\Itstep - P51\\C#\\HW_5.1\\BLL\\Modules\\Array.cs",
+              "RelativeDocumentMoniker": "BLL\\Modules\\Array.cs",
+              "ToolTip": "E:\\Itstep - P51\\C#\\HW_5.1\\BLL\\Modules\\Array.cs",
+              "RelativeToolTip": "BLL\\Modules\\Array.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAYwGAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T13:15:40.843Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ISort.cs",
+              "DocumentMoniker": "E:\\Itstep - P51\\C#\\HW_5.1\\BLL\\Interfaces\\ISort.cs",
+              "RelativeDocumentMoniker": "BLL\\Interfaces\\ISort.cs",
+              "ToolTip": "E:\\Itstep - P51\\C#\\HW_5.1\\BLL\\Interfaces\\ISort.cs",
+              "RelativeToolTip": "BLL\\Interfaces\\ISort.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T13:15:00.378Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IMath.cs",
+              "DocumentMoniker": "E:\\Itstep - P51\\C#\\HW_5.1\\BLL\\Interfaces\\IMath.cs",
+              "RelativeDocumentMoniker": "BLL\\Interfaces\\IMath.cs",
+              "ToolTip": "E:\\Itstep - P51\\C#\\HW_5.1\\BLL\\Interfaces\\IMath.cs",
+              "RelativeToolTip": "BLL\\Interfaces\\IMath.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T13:14:53.854Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IOutput.cs",
+              "DocumentMoniker": "E:\\Itstep - P51\\C#\\HW_5.1\\BLL\\Interfaces\\IOutput.cs",
+              "RelativeDocumentMoniker": "BLL\\Interfaces\\IOutput.cs",
+              "ToolTip": "E:\\Itstep - P51\\C#\\HW_5.1\\BLL\\Interfaces\\IOutput.cs",
+              "RelativeToolTip": "BLL\\Interfaces\\IOutput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T13:14:48.849Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Itstep - P51\\C#\\HW_5.1\\HW_5.1\\Program.cs",
+              "RelativeDocumentMoniker": "HW_5.1\\Program.cs",
+              "ToolTip": "E:\\Itstep - P51\\C#\\HW_5.1\\HW_5.1\\Program.cs",
+              "RelativeToolTip": "HW_5.1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T13:14:05.446Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

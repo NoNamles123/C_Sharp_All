@@ -1,0 +1,42 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Itstep - P51\\C#\\HW_2.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9130DD4F-C8CE-4D54-A6FD-093AD27B3420}|HW_2.2\\HW_2.2.csproj|e:\\itstep - p51\\c#\\hw_2.2\\hw_2.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9130DD4F-C8CE-4D54-A6FD-093AD27B3420}|HW_2.2\\HW_2.2.csproj|solutionrelative:hw_2.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 260,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Itstep - P51\\C#\\HW_2.2\\HW_2.2\\Program.cs",
+              "RelativeDocumentMoniker": "HW_2.2\\Program.cs",
+              "ToolTip": "E:\\Itstep - P51\\C#\\HW_2.2\\HW_2.2\\Program.cs",
+              "RelativeToolTip": "HW_2.2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T12:20:33.227Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

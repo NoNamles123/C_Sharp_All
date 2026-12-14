@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Itstep - P51\\C#\\Lesson_7.1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F0580FB4-DF48-4F5E-9614-7EACA1C3763A}|Lesson_7.1\\Lesson_7.1.csproj|e:\\itstep - p51\\c#\\lesson_7.1\\lesson_7.1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0580FB4-DF48-4F5E-9614-7EACA1C3763A}|Lesson_7.1\\Lesson_7.1.csproj|solutionrelative:lesson_7.1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Itstep - P51\\C#\\Lesson_7.1\\Lesson_7.1\\Program.cs",
+              "RelativeDocumentMoniker": "Lesson_7.1\\Program.cs",
+              "ToolTip": "E:\\Itstep - P51\\C#\\Lesson_7.1\\Lesson_7.1\\Program.cs",
+              "RelativeToolTip": "Lesson_7.1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:32:49.422Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

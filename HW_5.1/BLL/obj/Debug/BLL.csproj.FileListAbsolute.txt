@@ -1,0 +1,6 @@
+E:\Itstep - P51\C#\HW_5.1\BLL\bin\Debug\BLL.dll
+E:\Itstep - P51\C#\HW_5.1\BLL\bin\Debug\BLL.pdb
+E:\Itstep - P51\C#\HW_5.1\BLL\obj\Debug\BLL.csproj.AssemblyReference.cache
+E:\Itstep - P51\C#\HW_5.1\BLL\obj\Debug\BLL.csproj.CoreCompileInputs.cache
+E:\Itstep - P51\C#\HW_5.1\BLL\obj\Debug\BLL.dll
+E:\Itstep - P51\C#\HW_5.1\BLL\obj\Debug\BLL.pdb

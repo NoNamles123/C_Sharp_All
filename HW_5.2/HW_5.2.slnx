@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BLL/BLL.csproj" />
+  <Project Path="HW_5.2/HW_5.2.csproj" />
+</Solution>
